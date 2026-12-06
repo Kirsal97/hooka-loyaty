@@ -36,7 +36,7 @@ gem "bootsnap", require: false
 gem "thruster", require: false
 
 # Internationalization
-gem "rails-i18n", "~> 8.0"
+gem "rails-i18n", "~> 8.1"
 
 # Pinned below 3.0: json 3.x dropped support for passing options as a
 # positional hash, which breaks ActiveSupport::JSON.decode on Rails 8.1.3.1.
